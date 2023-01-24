@@ -13,7 +13,8 @@
 <img width="927" alt="Screenshot 2023-01-24 at 9 16 27 AM" src="https://user-images.githubusercontent.com/104462124/214365255-f2b35b26-c36f-4f71-853f-81b2779bb304.png">
 
 # Journals Tab
-<img width="932" alt="Screenshot 2023-01-24 at 9 21 40 AM" src="https://user-images.githubusercontent.com/104462124/214365334-bc72aa5f-125e-4b2d-88d2-7165bbd9cf44.png">
+<img width="923" alt="Screenshot 2023-01-24 at 9 36 09 AM" src="https://user-images.githubusercontent.com/104462124/214366524-a9306fc5-7c18-4c20-863d-4d2747ab61b4.png">
+
 
 # Journals Details
 <img width="935" alt="Screenshot 2023-01-24 at 9 26 21 AM" src="https://user-images.githubusercontent.com/104462124/214365404-c1fcfd19-e881-4259-baa5-83dc4a0a68c5.png">
