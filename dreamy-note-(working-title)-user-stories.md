@@ -72,6 +72,8 @@
     * I can select a Dreams tab and click an Add Dream button
       * I can add the date of the dream 
       * I can add a description of the dream using a Rich Text Editor to format it to my liking
+      * I can add a reflection on the dream to write down what I thought about it
+      * I can decide to make my dream entry private or public
       * I can save the Dream to a specific Journal
 
 ### View Dreams
@@ -111,32 +113,23 @@
 
 ### Update Themes
 * As a logged in user, I can add or remove Theme tags from my Dream entries
-
-
-## Reflections (comments)
-
-### Add/Create Reflections
-* As a logged in user, I would like to reflect/comment on my Dream entries to add context or insight to them after writing them out.
- * While on the Dreams tab:
-   * I can select a Dream and click an Add Reflection button
-   * I can add reflections to the dream in any format I choose using a Rich Text Editor
-   * I can save that reflection to the Dream entry it is related to
-
-
-### View Reflections
-* As a logged in user, I would like to view the Reflections I have added to my dreams
-  * While on the Dreams tab:
-   * I can click on the Dream I would like to view
-   * If I have added a Reflection to the Dream, it will appear with the Dream entry
-
-### Update Reflections
-* As a logged in user, I would like to be able to update my Reflections
-  * While on the selected Dream entry's page:
-   * I can click on the Reflection to edit it much the same way I created it.
-   * I can click a Save button to save the changes I have made.
-
-### Delete Reflections
-* As a logged in user, I would like to be able to delete any reflections on my Dream entries
-  * While on my selected Dream entry's page:
-    * I can click on a Delete Reflection button to remove that Reflection from it's associated Dream.
   
+
+## Following/Followers
+
+### Follow friends
+* As a logged in user, I can follow my friends by username to share dreams with.
+* My friends can also follow me by username
+  * While on any page of the app: 
+   * I can click on the Friends tab and click an Add Friend button, which will prompt me to enter the username of the friend I want to follow.
+   
+
+### View Follows
+* As a logged in user I would like to view a list of people I follow/who is following me
+ * On the Friends tab of the app:
+  * I can view a list of people I follow and people who follow me
+
+### Remove Follows
+* As a logged in user I can remove people I do not want to follow anymore
+ * On the Friends tab of the app:
+  * I can click on a user I follow and select a Unfollow button 
