@@ -9,7 +9,7 @@ dreamy note is a Dream Journaling app loosely based on Evernote. Users can add d
 * Logged in users are directed to their dashboard.
 * Logged out users are directed to a splash page asking them to login again.
 
-2. Dreams (Rich Text Editor)
+2. Dreams 
 * Logged in users can create new Dream entries
 * Logged in users can view all of their past Dream entries on the Dreams tab
 * Logged in users can edit and delete their Dream entries
@@ -25,17 +25,11 @@ dreamy note is a Dream Journaling app loosely based on Evernote. Users can add d
 * Logged in users can edit or remove Theme tags from their Dream entries
 
 
-5. Following/ Followers
-* Logged in users can follow other users to see their shared dreams
-* Logged in users can unfollow other users
+5. Search
+* Logged in users can use a search bar to filter their dreams by Tags
 
-# BONUS FEATURES
+### Bonus:
+6. Rich text editor
+* logged in users can use a rich text editor to format their dream entries
 
-6. Dream Feed (Dreamscape?)
-* Logged in users can view a daily feed of Dream entries that people they follow have shared.
-* Logged in users can choose to share their own Dream entries with the Dream Feed
-* Logged in users can choose to unshare their entries to the Dream Feed
-
-7. Comments
-* Logged in users can add/remove comments from dreams shared by people they follow
 
