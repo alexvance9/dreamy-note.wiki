@@ -113,23 +113,4 @@
 
 ### Update Themes
 * As a logged in user, I can add or remove Theme tags from my Dream entries
-  
-
-## Following/Followers
-
-### Follow friends
-* As a logged in user, I can follow my friends by username to share dreams with.
-* My friends can also follow me by username
-  * While on any page of the app: 
-   * I can click on the Friends tab and click an Add Friend button, which will prompt me to enter the username of the friend I want to follow.
-   
-
-### View Follows
-* As a logged in user I would like to view a list of people I follow/who is following me
- * On the Friends tab of the app:
-  * I can view a list of people I follow and people who follow me
-
-### Remove Follows
-* As a logged in user I can remove people I do not want to follow anymore
- * On the Friends tab of the app:
-  * I can click on a user I follow and select a Unfollow button 
+ 
